@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Stylish Family for clothing alterations, custom suits, and custom dresses in Burlington, Ontario. Call, visit, or send us a message.">
+  <meta name="keywords" content="contact tailor Burlington, alterations near me, custom suits Burlington Ontario">
+  <title>Contact Us | Stylish Family – Tailoring &amp; Alterations Burlington</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="header header--solid" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">
+        <span class="logo-icon">&#10022;</span>
+        <span class="logo-text">Stylish<span class="logo-accent">Family</span></span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="contact.html" class="nav__link active">Contact</a></li>
+        <li><a href="tel:+19055551234" class="nav__link nav__cta">Call Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__overlay"></div>
+    <div class="container">
+      <span class="section-tag">Get In Touch</span>
+      <h1 class="page-hero__title">Contact <span class="text-accent">Us</span></h1>
+      <p class="page-hero__subtitle">We'd love to hear from you. Reach out to schedule a consultation or get a quote.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section">
+    <div class="container">
+      <div class="contact__grid">
+        <!-- Contact Info -->
+        <div class="contact__info">
+          <div class="contact__info-card">
+            <div class="contact__info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <h3>Call Us</h3>
+              <a href="tel:+19055551234" class="contact__info-value">(905) 555-1234</a>
+              <p class="contact__info-note">Tap to call on mobile</p>
+            </div>
+          </div>
+
+          <div class="contact__info-card">
+            <div class="contact__info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h3>Visit Us</h3>
+              <p class="contact__info-value">Burlington, Ontario, Canada</p>
+              <a href="https://maps.app.goo.gl/xtAkZgMnritPy6B1A" target="_blank" rel="noopener" class="contact__info-link">Get Directions &rarr;</a>
+            </div>
+          </div>
+
+          <div class="contact__info-card">
+            <div class="contact__info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h3>Business Hours</h3>
+              <div class="contact__hours">
+                <div class="hours-row">
+                  <span>Monday &ndash; Friday</span>
+                  <span>9:00 AM &ndash; 6:00 PM</span>
+                </div>
+                <div class="hours-row">
+                  <span>Saturday</span>
+                  <span>10:00 AM &ndash; 4:00 PM</span>
+                </div>
+                <div class="hours-row">
+                  <span>Sunday</span>
+                  <span>Closed</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact__form-wrapper">
+          <h2 class="contact__form-title">Send Us a Message</h2>
+          <p class="contact__form-subtitle">Have a question or want to schedule a consultation? Fill out the form below and we'll get back to you promptly.</p>
+          <form class="contact__form" id="contactForm">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name *</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Your full name" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="(905) 000-0000" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email (Optional)</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service" class="form-label">Service Interested In</label>
+              <select id="service" name="service" class="form-input form-select">
+                <option value="">Select a service...</option>
+                <option value="alterations">Clothing Alterations</option>
+                <option value="custom-suit">Custom Suit Design</option>
+                <option value="custom-dress">Custom Dress Design</option>
+                <option value="repairs">Garment Repairs</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message *</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell us about what you need..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            <p class="form-disclaimer">We typically respond within 24 hours during business days.</p>
+          </form>
+          <div class="contact__form-success" id="formSuccess" style="display:none;">
+            <div class="success-icon">&#10003;</div>
+            <h3>Message Sent!</h3>
+            <p>Thank you for reaching out. We'll get back to you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="contact-map">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2906.4!2d-79.8338452!3d43.3235476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882c9f5cfc22fe0d%3A0xc882ee240109f701!2sStylish%20Family%20clothing%20alteration%20%26%20tailoring!5e0!3m2!1sen!2sca!4v1"
+      width="100%"
+      height="450"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="Stylish Family Location in Burlington, Ontario">
+    </iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo">
+            <span class="logo-icon">&#10022;</span>
+            <span class="logo-text">Stylish<span class="logo-accent">Family</span></span>
+          </a>
+          <p class="footer__tagline">Expert tailoring and alterations in Burlington, Ontario. Quality craftsmanship for the perfect fit.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#alterations">Alterations</a></li>
+            <li><a href="services.html#suits">Custom Suits</a></li>
+            <li><a href="services.html#dresses">Custom Dresses</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><a href="tel:+19055551234">(905) 555-1234</a></li>
+            <li>Burlington, ON, Canada</li>
+            <li>Mon&ndash;Sat: 9AM &ndash; 6PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Stylish Family. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Call Button -->
+  <a href="tel:+19055551234" class="mobile-call-btn" aria-label="Call Stylish Family">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
